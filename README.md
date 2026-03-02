@@ -184,11 +184,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 If this template helped you, please give it a star on GitHub!
 
-## 📧 Contact
-
-For questions or support, please open an issue on GitHub or contact me via email.
-
-halilovrauf268@gmail.com
 
 ---
 
